@@ -41,7 +41,7 @@ def calcDefaultStarttime():
 		offset = lastMACbyte() * 30
 	except:
 		offset = 7680
-	return (5 * 60 * 60) + offset
+	return (8 * 60 * 60) + offset
 
 
 # Set default configuration
